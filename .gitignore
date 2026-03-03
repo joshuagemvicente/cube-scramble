@@ -14,5 +14,6 @@ pnpm-debug.log*
 .DS_Store
 .vscode/
 .idea/
+tsup.config.js
 
 AGENTS.md
